@@ -81,7 +81,4 @@ java Main
 
 ## 🎯 Objetivo Educacional
 
-Este projeto foi desenvolvido com fins **educacionais**, visando consolidar conhecimentos básicos de Java e preparar o terreno para aplicações backend mais robustas no futuro.
-
----
-  um portfólio **muito sólido** 👏💙
+Este projeto foi desenvolvido com fins **educacionais**, visando consolidar conhecimentos básicos de Java e preparar o terreno para aplicações backend mais robustas no futuro.um portfólio **muito sólido** 👏💙
